@@ -1,1 +1,0 @@
-# MPAS-tutorial no NCAR/UCAR em Boulder CO USA Setembro de 2023
