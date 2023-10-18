@@ -34,13 +34,13 @@ A dinâmica do curso foi uma sequência de apresentações seguida de uma breve 
 
 ### Wednesday, 20 September
 
-9:00 | – | 9:20 (20 mins) | Unique aspects of MPAS code: Registry, pools, and   logging ("slides":)
-9:20 | – | 9:50 (30 mins) | Adding passive tracers to MPAS-Atmosphere   simulations ("slides":)
-9:50 | – | 10:20 (30 mins) | Computing new diagnostic fields in MPAS-Atmosphere   simulations ("slides":)
+9:00 | – | 9:20 (20 mins) | Unique aspects of MPAS code: Registry, pools, and   logging ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_software_framework.pdf)
+9:20 | – | 9:50 (30 mins) | Adding passive tracers to MPAS-Atmosphere   simulations ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/passive_tracers.pdf)
+9:50 | – | 10:20 (30 mins) | Computing new diagnostic fields in MPAS-Atmosphere   simulations ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/diagnostics.pdf)
 10:20 | – | 10:35 (15 mins) | Break
-10:35 | – | 11:15 (40 mins) | Spatial discretization, filters and transport ("slides":)
-11:15 | – | 11:35 (20 mins) | MPAS mesh generation   (slides)
-11:35 | – | 12:00 (25 mins) | New MPAS capabilities under development, and   concluding remarks ("slides":)
+10:35 | – | 11:15 (40 mins) | Spatial discretization, filters and transport ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_transport_filters_202309.pdf)
+11:15 | – | 11:35 (20 mins) | MPAS mesh generation   ("slides":) https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/mesh_generation.pdf
+11:35 | – | 12:00 (25 mins) | New MPAS capabilities under development, and   concluding remarks ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_future_202309.pdf)
 
 ## Atividades práticas do curso MPAS tutorial
 
