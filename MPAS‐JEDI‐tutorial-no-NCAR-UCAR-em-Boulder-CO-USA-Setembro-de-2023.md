@@ -2,7 +2,7 @@
 
 ## Descrição do material
 
-O material disponivel aqui é uma descrição das atividades realizadas pelos participantes e o material disponibilizados pelo NCAR durante o curso, (disponivel no link https://www.mmm.ucar.edu/events/tutorials/mpas) com uma tradução livre de alguns trechos do texto disponibilizado, originalmente em ingles. Como o material está disponível por acesso público o material aqui é linkado para os locais do material disponível no site do NCAR, sendo mantido os direitos autoriais dos autores e instituições responsáveis. 
+O material disponivel aqui é uma descrição das atividades realizadas pelos participantes e o material disponibilizados pelo NCAR durante o curso, (disponivel no [link](https://www.mmm.ucar.edu/events/tutorials/mpas)) com uma tradução livre de alguns trechos do texto disponibilizado, originalmente em ingles. Como o material está disponível por acesso público o material aqui é linkado para os locais do material disponível no site do NCAR, sendo mantido os direitos autoriais dos autores e instituições responsáveis. 
 
 Informações sobre a realização do curso e sobre os participantes está disponível aqui.
 
