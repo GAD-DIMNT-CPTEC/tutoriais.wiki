@@ -25,12 +25,12 @@ A dinâmica do curso foi uma sequência de apresentações seguida de uma breve 
 
 ### Tuesday, 19 September
 
-9:00 | – | 9:45 (45 mins) | Dynamics and dynamics configuration ("slides":)
-9:45 | – | 10:30 (45 mins) | Physics and physics configuration ("slides":)
+9:00 | – | 9:45 (45 mins) | Dynamics and dynamics configuration ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_dynamics_202309.pdf)
+9:45 | – | 10:30 (45 mins) | Physics and physics configuration ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAStutorial20230919_physics.pdf)
 10:30 | – | 10:45 (15 mins) | Break
-10:45 | – | 11:15 (30 mins) | An overview of the structure of MPAS meshes ("slides":)
-11:15 | – | 11:45 (30 mins) | Running MPAS, part 3: Preparing limited-area meshes   and LBCs ("slides":)
-11:45 | – | 12:15 (30 mins) | Post-processing and visualizing MPAS-Atmosphere   output ("slides":)
+10:45 | – | 11:15 (30 mins) | An overview of the structure of MPAS meshes ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/mesh_structure.pdf)
+11:15 | – | 11:45 (30 mins) | Running MPAS, part 3: Preparing limited-area meshes   and LBCs ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/regional_mpas_20230918.pdf)
+11:45 | – | 12:15 (30 mins) | Post-processing and visualizing MPAS-Atmosphere   output ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/postproc_and_viz.pdf)
 
 ### Wednesday, 20 September
 
