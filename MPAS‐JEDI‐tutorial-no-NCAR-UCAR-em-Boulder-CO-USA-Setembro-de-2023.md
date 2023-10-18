@@ -12,7 +12,7 @@ A dinâmica do curso foi uma sequência de apresentações seguida de uma breve 
 
 ## Programa das apresentaçãoes e link das apresentações.
 
-### 21 September
+### Thursday, 21 September
 
 8:30	–	9:00 (30 mins)	Registration
 9:00	–	9:20 (20 mins)	Welcome and Participants' Introduction	Jake Liu
@@ -24,7 +24,7 @@ A dinâmica do curso foi uma sequência de apresentações seguida de uma breve 
 13:30	–	14:00 (30 mins)	Algorithms (1): 3D/4DEnVar (slides) Robert Nystrom
 15:15	–	15:45 (30 mins)	Observations (2): Assimilate "conventional" obs (slides) Junmei Ban
 
-### 22 September
+### Friday, 22 September
 
 9:00 | – | 9:45 (45 mins) | Algorithms (2): 3DVar, Static B, and hybrid-EnVar (slides) | Byoung-Joo Jung
 9:45 | – | 10:30 (45 mins) | Observations (3): Satellite radiance DA (slides) | Jake Liu
@@ -43,12 +43,12 @@ https://www2.mmm.ucar.edu/projects/mpas/mpas_atmosphere_users_guide_8.0.1.pdf
 
 As atividades práticas foram desenvolvidas em seções específicas para esse fim, cujo a lista abaixo detalha as seções no curso.
 
-### 21 September
+### Thursday, 21 September
 
 11:30	–	12:30 (60 mins)	Practical session (1): code build/ctest, obs conversion, hofx	
 15:45	–	17:00 (75 mins)	Practical session (2): 3D/4DEnVar with conventional obs	
 
-### 22 September
+### Friday 22 September
 
 11:15	–	12:30 (75 mins)	Practical session (3): 3DVar/Hybrid with satellite radiance	
 14:50	–	16:30 (100 mins)	Practical session (4): EDA/LETKF, Plot OMB/OMA, Regional	
