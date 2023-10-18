@@ -15,33 +15,32 @@ A dinâmica do curso foi uma sequência de apresentações seguida de uma breve 
 ### Monday, 18 September
 
 9:00 | – | 9:30 | Registration
-9:30 | – | 9:50 (20 mins) | MPAS Overview (slides)
-9:50 | – | 10:10 (20 mins) | Downloading and compiling MPAS-Atmosphere (slides)
-10:10 | – | 11:05 (55 mins) | Running MPAS, part 1: Creating ICs and running a   basic global simulation (slides)
+9:30 | – | 9:50 (20 mins) | MPAS Overview ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_overview_202309.pdf)
+9:50 | – | 10:10 (20 mins) | Downloading and compiling MPAS-Atmosphere ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/downloading_and_compiling.pdf)
+10:10 | – | 11:05 (55 mins) | Running MPAS, part 1: Creating ICs and running a   basic global simulation ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/running_part1.pdf)
 11:05 | – | 11:20 (15 mins) | Break
-11:20 | – | 11:30 (10 mins) | Introduction to the practical exercises (slides)
-11:30 | – | 12:30 (60 mins) | Practical   session
+11:20 | – | 11:30 (10 mins) | Introduction to the practical exercises ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/practice_introduction.pdf)
 12:30 | – | 13:30 (60 mins) | Lunch
-13:30 | – | 14:00 (30 mins) | Running MPAS, part 2: Variable-resolution, I/O   streams, restarts, and other options (slides)
+13:30 | – | 14:00 (30 mins) | Running MPAS, part 2: Variable-resolution, I/O   streams, restarts, and other options ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/running_part2.pdf)
 
 ### Tuesday, 19 September
 
-9:00 | – | 9:45 (45 mins) | Dynamics and dynamics configuration (slides)
-9:45 | – | 10:30 (45 mins) | Physics and physics configuration (slides)
+9:00 | – | 9:45 (45 mins) | Dynamics and dynamics configuration ("slides":)
+9:45 | – | 10:30 (45 mins) | Physics and physics configuration ("slides":)
 10:30 | – | 10:45 (15 mins) | Break
-10:45 | – | 11:15 (30 mins) | An overview of the structure of MPAS meshes (slides)
-11:15 | – | 11:45 (30 mins) | Running MPAS, part 3: Preparing limited-area meshes   and LBCs (slides)
-11:45 | – | 12:15 (30 mins) | Post-processing and visualizing MPAS-Atmosphere   output (slides)
+10:45 | – | 11:15 (30 mins) | An overview of the structure of MPAS meshes ("slides":)
+11:15 | – | 11:45 (30 mins) | Running MPAS, part 3: Preparing limited-area meshes   and LBCs ("slides":)
+11:45 | – | 12:15 (30 mins) | Post-processing and visualizing MPAS-Atmosphere   output ("slides":)
 
 ### Wednesday, 20 September
 
-9:00 | – | 9:20 (20 mins) | Unique aspects of MPAS code: Registry, pools, and   logging (slides)
-9:20 | – | 9:50 (30 mins) | Adding passive tracers to MPAS-Atmosphere   simulations (slides)
-9:50 | – | 10:20 (30 mins) | Computing new diagnostic fields in MPAS-Atmosphere   simulations (slides)
+9:00 | – | 9:20 (20 mins) | Unique aspects of MPAS code: Registry, pools, and   logging ("slides":)
+9:20 | – | 9:50 (30 mins) | Adding passive tracers to MPAS-Atmosphere   simulations ("slides":)
+9:50 | – | 10:20 (30 mins) | Computing new diagnostic fields in MPAS-Atmosphere   simulations ("slides":)
 10:20 | – | 10:35 (15 mins) | Break
-10:35 | – | 11:15 (40 mins) | Spatial discretization, filters and transport (slides)
+10:35 | – | 11:15 (40 mins) | Spatial discretization, filters and transport ("slides":)
 11:15 | – | 11:35 (20 mins) | MPAS mesh generation   (slides)
-11:35 | – | 12:00 (25 mins) | New MPAS capabilities under development, and   concluding remarks (slides)
+11:35 | – | 12:00 (25 mins) | New MPAS capabilities under development, and   concluding remarks ("slides":)
 
 ## Atividades práticas do curso MPAS tutorial
 
