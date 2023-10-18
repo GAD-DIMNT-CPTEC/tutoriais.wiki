@@ -14,25 +14,27 @@ A dinâmica do curso foi uma sequência de apresentações seguida de uma breve 
 
 ### 21 September
 
-9:00 | – | 9:30 | Registration
-9:30 | – | 9:50 (20 mins) | MPAS Overview (slides)
-9:50 | – | 10:10 (20 mins) | Downloading and compiling MPAS-Atmosphere (slides)
-10:10 | – | 11:05 (55 mins) | Running MPAS, part 1: Creating ICs and running a   basic global simulation (slides)
-11:05 | – | 11:20 (15 mins) | Break
-11:20 | – | 11:30 (10 mins) | Introduction to the practical exercises (slides)
-11:30 | – | 12:30 (60 mins) | Practical   session
-12:30 | – | 13:30 (60 mins) | Lunch
-13:30 | – | 14:00 (30 mins) | Running MPAS, part 2: Variable-resolution, I/O   streams, restarts, and other options (slides)
+8:30	–	9:00 (30 mins)	Registration
+9:00	–	9:20 (20 mins)	Welcome and Participants' Introduction	Jake Liu
+9:20	–	10:10 (50 mins)	Fundamentals of Data Assimilation (slides) Chris Snyder
+10:10	–	10:30 (20 mins)	Photo Taken and Break	
+10:30	–	11:00 (30 mins)	MPAS-JEDI Overview & Introduction to the practical exercises (slides) Jake Liu
+11:00	–	11:30 (30 mins)	Observations (1): Converting bufr obs to IODA format & HofX Application (slides) Junmei Ban
+12:30	–	13:30 (60 mins)	Lunch	
+13:30	–	14:00 (30 mins)	Algorithms (1): 3D/4DEnVar (slides) Robert Nystrom
+15:15	–	15:45 (30 mins)	Observations (2): Assimilate "conventional" obs (slides) Junmei Ban
 
 ### 22 September
 
-9:00 | – | 9:45 (45 mins) | Dynamics and dynamics configuration (slides)
-9:45 | – | 10:30 (45 mins) | Physics and physics configuration (slides)
-10:30 | – | 10:45 (15 mins) | Break
-10:45 | – | 11:15 (30 mins) | An overview of the structure of MPAS meshes (slides)
-11:15 | – | 11:45 (30 mins) | Running MPAS, part 3: Preparing limited-area meshes   and LBCs (slides)
-11:45 | – | 12:15 (30 mins) | Post-processing and visualizing MPAS-Atmosphere   output (slides)
-
+9:00 | – | 9:45 (45 mins) | Algorithms (2): 3DVar, Static B, and hybrid-EnVar (slides) | Byoung-Joo Jung
+9:45 | – | 10:30 (45 mins) | Observations (3): Satellite radiance DA (slides) | Jake Liu
+10:30 | – | 10:45 (15 mins) | Break |  
+10:45 | – | 11:15 (30 mins) | Algorithms (3): EDA and LETKF (slides) | Tao Sun
+12:30 | – | 13:30 (60 mins) | Lunch |  
+13:30 | – | 14:20 (50 mins) | Workflow & Graphics packages (slides) | Ivette Hernández Baños
+14:20 | – | 14:35 (15 mins) | Regional MPAS-JEDI (slides) | Jake Liu
+14:35 | – | 14:50 (15 mins) | Break |  
+ 
 ## Atividades práticas do curso MPAS tutorial
 
 Para desenvolver as atividades praticas do curso foi disponibilizado aos participantes um acesso ao supercomputador do NCAR chamado Cheyenne.ncar.edu para isso algumas ações de segurança foram requeridas como criar uma senha e utilizar uma autenticação de acesso através de um aplicativo do celular. Foi requerido que os participantes tivessem seu próprio leptop disponível durante o curso e que ele estivesse apto a acessar um ambiente Linux via acesso SSH. Foi criado um usuário no sistema Cheyenne e um ambiente de submissão de Jobs no supercomputador. Foi recomendado a leitura do manual da máquina para todos os participantes. O manual está disponível no seguinte link de internet:
@@ -43,21 +45,27 @@ As atividades práticas foram desenvolvidas em seções específicas para esse f
 
 ### 21 September
 
-11:30 | – | 12:30 (60 mins) | Practical session
-14:00 | – | 14:45 (45 mins) | Practical session
-15:00 | – | 16:00 (60 mins) | Practical session
+11:30	–	12:30 (60 mins)	Practical session (1): code build/ctest, obs conversion, hofx	
+15:45	–	17:00 (75 mins)	Practical session (2): 3D/4DEnVar with conventional obs	
 
 ### 22 September
 
-11:30 | – | 12:30 (60 mins) | Practical session
-14:00 | – | 14:45 (45 mins) | Practical session
-15:00 | – | 16:00 (60 mins) | Practical session
+11:15	–	12:30 (75 mins)	Practical session (3): 3DVar/Hybrid with satellite radiance	
+14:50	–	16:30 (100 mins)	Practical session (4): EDA/LETKF, Plot OMB/OMA, Regional	
 
-
-Nas atividades práticas houve uma lista de tarefas a serem desenvolvidas pelos participantes. As instruções para as aulas práticas estão disponives no link
-https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/
+Nas atividades práticas houve uma lista de tarefas a serem desenvolvidas pelos participantes. As instruções para as aulas práticas estão disponives no link https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/.
 
 A lista de atividades são as que se segue:
+
+0. Pré-requisitos e configuração do ambiente
+1. Compilando/Testando MPAS-JEDI
+2. Convertendo NCEP BUFR obs para o formato IODA-HDF5
+3. Executando o aplicativo HofX do MPAS-JEDI
+4. Gerando arquivos de localização e executando 3D/4DEnVar com obs "convencionais"
+5. Executando 3DVar e hybrid-3DEnVar
+6. Executando EDA e LETKF
+7. Traçando OMB/OMA a partir de dois experimentos
+8. Executando MPAS-JEDI regional
 
 
 ## Repositório dos dados usados nos exercicios na máquina cheyenne.ucar.edu
