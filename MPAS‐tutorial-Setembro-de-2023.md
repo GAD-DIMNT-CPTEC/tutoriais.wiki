@@ -14,33 +14,39 @@ A dinâmica do curso foi uma sequência de apresentações seguida de uma breve 
 
 ### Monday, 18 September
 
-|9:00 | – | 9:30 | Registration
-|9:30 | – | 9:50 (20 mins) | MPAS Overview ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_overview_202309.pdf)
-|9:50 | – | 10:10 (20 mins) | Downloading and compiling MPAS-Atmosphere ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/downloading_and_compiling.pdf)
-|10:10 | – | 11:05 (55 mins) | Running MPAS, part 1: Creating ICs and running a   basic global simulation ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/running_part1.pdf)
-|11:05 | – | 11:20 (15 mins) | Break
-|11:20 | – | 11:30 (10 mins) | Introduction to the practical exercises ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/practice_introduction.pdf)
-|12:30 | – | 13:30 (60 mins) | Lunch
-|13:30 | – | 14:00 (30 mins) | Running MPAS, part 2: Variable-resolution, I/O   streams, restarts, and other options ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/running_part2.pdf)
+| Início | - | Fim (duração) | Título | Autor |
+|--------|---|-----|--------|-------| 
+|9:00 | – | 9:30 | Registration| 
+|9:30 | – | 9:50 (20 mins) | MPAS Overview [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_overview_202309.pdf)| 
+|9:50 | – | 10:10 (20 mins) | Downloading and compiling MPAS-Atmosphere [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/downloading_and_compiling.pdf)| 
+|10:10 | – | 11:05 (55 mins) | Running MPAS, part 1: Creating ICs and running a   basic global simulation [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/running_part1.pdf)| 
+|11:05 | – | 11:20 (15 mins) | Break| 
+|11:20 | – | 11:30 (10 mins) | Introduction to the practical exercises [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/practice_introduction.pdf)| 
+|12:30 | – | 13:30 (60 mins) | Lunch| 
+|13:30 | – | 14:00 (30 mins) | Running MPAS, part 2: Variable-resolution, I/O   streams, restarts, and other options [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/running_part2.pdf)| 
 
 ### Tuesday, 19 September
 
-9:00 | – | 9:45 (45 mins) | Dynamics and dynamics configuration ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_dynamics_202309.pdf)
-9:45 | – | 10:30 (45 mins) | Physics and physics configuration ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAStutorial20230919_physics.pdf)
-10:30 | – | 10:45 (15 mins) | Break
-10:45 | – | 11:15 (30 mins) | An overview of the structure of MPAS meshes ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/mesh_structure.pdf)
-11:15 | – | 11:45 (30 mins) | Running MPAS, part 3: Preparing limited-area meshes   and LBCs ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/regional_mpas_20230918.pdf)
-11:45 | – | 12:15 (30 mins) | Post-processing and visualizing MPAS-Atmosphere   output ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/postproc_and_viz.pdf)
+| Início | - | Fim (duração) | Título | Autor |
+|--------|---|-----|--------|-------| 
+9:00 | – | 9:45 (45 mins) | Dynamics and dynamics configuration [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_dynamics_202309.pdf) | 
+9:45 | – | 10:30 (45 mins) | Physics and physics configuration [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAStutorial20230919_physics.pdf)| 
+10:30 | – | 10:45 (15 mins) | Break| 
+10:45 | – | 11:15 (30 mins) | An overview of the structure of MPAS meshes [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/mesh_structure.pdf)| 
+11:15 | – | 11:45 (30 mins) | Running MPAS, part 3: Preparing limited-area meshes   and LBCs [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/regional_mpas_20230918.pdf)| 
+11:45 | – | 12:15 (30 mins) | Post-processing and visualizing MPAS-Atmosphere   output [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/postproc_and_viz.pdf)| 
 
 ### Wednesday, 20 September
 
-9:00 | – | 9:20 (20 mins) | Unique aspects of MPAS code: Registry, pools, and   logging ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_software_framework.pdf)
-9:20 | – | 9:50 (30 mins) | Adding passive tracers to MPAS-Atmosphere   simulations ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/passive_tracers.pdf)
-9:50 | – | 10:20 (30 mins) | Computing new diagnostic fields in MPAS-Atmosphere   simulations ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/diagnostics.pdf)
-10:20 | – | 10:35 (15 mins) | Break
-10:35 | – | 11:15 (40 mins) | Spatial discretization, filters and transport ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_transport_filters_202309.pdf)
-11:15 | – | 11:35 (20 mins) | MPAS mesh generation   ("slides":) https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/mesh_generation.pdf
-11:35 | – | 12:00 (25 mins) | New MPAS capabilities under development, and   concluding remarks ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_future_202309.pdf)
+| Início | - | Fim (Duração) | Título | Autor |
+|--------|---|-----|--------|-------| 
+| 9:00 | – | 9:20 (20 mins) | Unique aspects of MPAS code: Registry, pools, and   logging [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_software_framework.pdf) | 
+| 9:20 | – | 9:50 (30 mins) | Adding passive tracers to MPAS-Atmosphere   simulations [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/passive_tracers.pdf)| 
+| 9:50 | – | 10:20 (30 mins) | Computing new diagnostic fields in MPAS-Atmosphere   simulations [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/diagnostics.pdf)| 
+| 10:20 | – | 10:35 (15 mins) | Break| 
+| 10:35 | – | 11:15 (40 mins) | Spatial discretization, filters and transport [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_transport_filters_202309.pdf)| 
+| 11:15 | – | 11:35 (20 mins) | MPAS mesh generation   [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/mesh_generation.pdf) | 
+| 11:35 | – | 12:00 (25 mins) | New MPAS capabilities under development, and   concluding remarks [slides](https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_future_202309.pdf)| 
 
 ## Atividades práticas do curso MPAS tutorial
 
@@ -67,8 +73,7 @@ As atividades práticas foram desenvolvidas em seções específicas para esse f
 14:00 | – | 14:45 (45 mins) | Practical session
 15:00 | – | 16:00 (60 mins) | Practical session
 
-Nas atividades práticas houve uma lista de tarefas a serem desenvolvidas pelos participantes. As instruções para as aulas práticas estão disponives no link
-https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/
+Nas atividades práticas houve uma lista de tarefas a serem desenvolvidas pelos participantes. As instruções para as aulas práticas estão disponives no link https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/
 
 A lista de atividades são as que se segue:
 
