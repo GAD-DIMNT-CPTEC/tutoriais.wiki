@@ -14,14 +14,14 @@ A dinâmica do curso foi uma sequência de apresentações seguida de uma breve 
 
 ### Monday, 18 September
 
-9:00 | – | 9:30 | Registration
-9:30 | – | 9:50 (20 mins) | MPAS Overview ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_overview_202309.pdf)
-9:50 | – | 10:10 (20 mins) | Downloading and compiling MPAS-Atmosphere ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/downloading_and_compiling.pdf)
-10:10 | – | 11:05 (55 mins) | Running MPAS, part 1: Creating ICs and running a   basic global simulation ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/running_part1.pdf)
-11:05 | – | 11:20 (15 mins) | Break
-11:20 | – | 11:30 (10 mins) | Introduction to the practical exercises ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/practice_introduction.pdf)
-12:30 | – | 13:30 (60 mins) | Lunch
-13:30 | – | 14:00 (30 mins) | Running MPAS, part 2: Variable-resolution, I/O   streams, restarts, and other options ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/running_part2.pdf)
+|9:00 | – | 9:30 | Registration
+|9:30 | – | 9:50 (20 mins) | MPAS Overview ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/MPAS_overview_202309.pdf)
+|9:50 | – | 10:10 (20 mins) | Downloading and compiling MPAS-Atmosphere ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/downloading_and_compiling.pdf)
+|10:10 | – | 11:05 (55 mins) | Running MPAS, part 1: Creating ICs and running a   basic global simulation ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/running_part1.pdf)
+|11:05 | – | 11:20 (15 mins) | Break
+|11:20 | – | 11:30 (10 mins) | Introduction to the practical exercises ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/practice_introduction.pdf)
+|12:30 | – | 13:30 (60 mins) | Lunch
+|13:30 | – | 14:00 (30 mins) | Running MPAS, part 2: Variable-resolution, I/O   streams, restarts, and other options ("slides":https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/lectures/running_part2.pdf)
 
 ### Tuesday, 19 September
 
