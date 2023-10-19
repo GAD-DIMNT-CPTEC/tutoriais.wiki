@@ -58,20 +58,26 @@ As atividades práticas foram desenvolvidas em seções específicas para esse f
 
 ### Monday, 18 September
 
-11:30 | – | 12:30 (60 mins) | Practical session
-14:00 | – | 14:45 (45 mins) | Practical session
-15:00 | – | 16:00 (60 mins) | Practical session
+| Início | - | Fim (Duração) | Título | Autor |
+|--------|---|-----|--------|-------| 
+|11:30 | – | 12:30 (60 mins) | Practical session | 
+|14:00 | – | 14:45 (45 mins) | Practical session |
+|15:00 | – | 16:00 (60 mins) | Practical session |
 
 ### Tuesday, 19 September
 
-11:30 | – | 12:30 (60 mins) | Practical session
-14:00 | – | 14:45 (45 mins) | Practical session
-15:00 | – | 16:00 (60 mins) | Practical session
+| Início | - | Fim (Duração) | Título | Autor |
+|--------|---|-----|--------|-------| 
+|11:30 | – | 12:30 (60 mins) | Practical session |
+|14:00 | – | 14:45 (45 mins) | Practical session |
+|15:00 | – | 16:00 (60 mins) | Practical session |
 
 ### Wednesday, 20 September
 
-14:00 | – | 14:45 (45 mins) | Practical session
-15:00 | – | 16:00 (60 mins) | Practical session
+| Início | - | Fim (Duração) | Título | Autor |
+|--------|---|-----|--------|-------| 
+|14:00 | – | 14:45 (45 mins) | Practical session|
+|15:00 | – | 16:00 (60 mins) | Practical session|
 
 Nas atividades práticas houve uma lista de tarefas a serem desenvolvidas pelos participantes. As instruções para as aulas práticas estão disponives no link https://www2.mmm.ucar.edu/projects/mpas/tutorial/Boulder2023/
 
