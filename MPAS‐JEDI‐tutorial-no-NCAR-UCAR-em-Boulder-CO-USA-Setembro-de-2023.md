@@ -86,6 +86,7 @@ http://ftp1.cptec.inpe.br/pesquisa/das/MPAS-Tutorial-NCAR-2023/mpas_jedi_tutoria
 A estrutura de diretório é ilustrada pela figura abaixo:
 
 
+<img width="428" alt="Captura de tela 2023-10-19 152252" src="https://github.com/GAD-DIMNT-CPTEC/tutoriais/assets/105943057/84681a8a-3890-49ec-afec-93237552cd91">
 
 
 
