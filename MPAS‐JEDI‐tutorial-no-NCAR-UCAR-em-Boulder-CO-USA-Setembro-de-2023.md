@@ -14,28 +14,29 @@ A dinâmica do curso foi uma sequência de apresentações seguida de uma breve 
 
 ### Thursday, 21 September
 
-
-8:30	–	9:00 (30 mins)	Registration
-9:00	–	9:20 (20 mins)	Welcome and Participants' Introduction	Jake Liu
-9:20	–	10:10 (50 mins)	Fundamentals of Data Assimilation ("slides":https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/1-IntroDA.pdf) Chris Snyder
-10:10	–	10:30 (20 mins)	Photo Taken and Break	
-10:30	–	11:00 (30 mins)	MPAS-JEDI Overview & Introduction to the practical exercises ("slides":https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/2-Overview.pdf) Jake Liu
-11:00	–	11:30 (30 mins)	Observations (1): Converting bufr obs to IODA format & HofX Application ("slides":https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/3-obs2ioda_hofx.pdf) Junmei Ban
-12:30	–	13:30 (60 mins)	Lunch	
-13:30	–	14:00 (30 mins)	Algorithms (1): 3D/4DEnVar ("slides"https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/4-3D4DEnVar.pdf) Robert Nystrom
-15:15	–	15:45 (30 mins)	Observations (2): Assimilate "conventional" obs ("slides":https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/5-CONV_DA.pdf) Junmei Ban
+| Início | - | Fim | Título | Autor |
+|--------|---|-----|--------|-------| 
+| 8:30	| –| 	9:00 (30 mins)| 	Registration| 
+| 9:00	| –| 	9:20 (20 mins)| 	Welcome and Participants' Introduction	| Jake Liu| 
+| 9:20	| –| 	10:10 (50 mins)	| Fundamentals of Data Assimilation ([slides](https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/1-IntroDA.pdf) | Chris Snyder| 
+| 10:10	| –| 	10:30 (20 mins)	| Photo Taken and Break	
+| 10:30	| –| 	11:00 (30 mins)	| MPAS-JEDI Overview & Introduction to the practical exercises [slides](https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/2-Overview.pdf) | Jake Liu| 
+| 11:00	| –| 	11:30 (30 mins)	| Observations (1): Converting bufr obs to IODA format & HofX Application [slides](https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/3-obs2ioda_hofx.pdf) | Junmei Ban| 
+| 12:30	| –| 	13:30 (60 mins)	| Lunch	
+| 13:30	| –| 	14:00 (30 mins)	| Algorithms (1): 3D/4DEnVar [slides](https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/4-3D4DEnVar.pdf) | Robert Nystrom |  
+| 15:15	| – | 15:45 (30 mins)| 	Observations (2): Assimilate "conventional" obs [slides](https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/5-CONV_DA.pdf) |  Junmei Ban | 
 
 ### Friday, 22 September
 
 | Início | - | Fim | Título | Autor |
 |--------|---|-----|--------|-------| 
-|9:00 | – | 9:45 (45 mins) | Algorithms (2): 3DVar, Static B, and hybrid-EnVar ([slides](https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/6-3DVar_StaticB_Hybrid.pdf)) | Byoung-Joo Jung |
-|9:45 | – | 10:30 (45 mins) | Observations (3): Satellite radiance DA ("slides":https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/7-RadianceDA.pdf) | Jake Liu |
+|9:00 | – | 9:45 (45 mins) | Algorithms (2): 3DVar, Static B, and hybrid-EnVar ([slides](https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/6-3DVar_StaticB_Hybrid.pdf) | Byoung-Joo Jung |
+|9:45 | – | 10:30 (45 mins) | Observations (3): Satellite radiance DA [slides](https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/7-RadianceDA.pdf) | Jake Liu |
 |10:30 | – | 10:45 (15 mins) | Break |  
-|10:45 | – | 11:15 (30 mins) | Algorithms (3): EDA and LETKF ("slides":https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/8-EDA-LETKF.pdf) | Tao Sun |
+|10:45 | – | 11:15 (30 mins) | Algorithms (3): EDA and LETKF [slides](https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/8-EDA-LETKF.pdf) | Tao Sun |
 |12:30 | – | 13:30 (60 mins) | Lunch |  
-|13:30 | – | 14:20 (50 mins) | Workflow & Graphics packages ("slides":https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/9-Workflow-Graphics.pdf) | Ivette Hernández Baños |
-|14:20 | – | 14:35 (15 mins) | Regional MPAS-JEDI ("slides":https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/10-Regional.pdf) | Jake Liu |
+|13:30 | – | 14:20 (50 mins) | Workflow & Graphics packages [slides](https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/9-Workflow-Graphics.pdf) | Ivette Hernández Baños |
+|14:20 | – | 14:35 (15 mins) | Regional MPAS-JEDI [slides](https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/lectures/10-Regional.pdf) | Jake Liu |
 |14:35 | – | 14:50 (15 mins) | Break |  
  
 ## Atividades práticas do curso MPAS tutorial
@@ -48,13 +49,17 @@ As atividades práticas foram desenvolvidas em seções específicas para esse f
 
 ### Thursday, 21 September
 
-11:30	–	12:30 (60 mins)	Practical session (1): code build/ctest, obs conversion, hofx	
-15:45	–	17:00 (75 mins)	Practical session (2): 3D/4DEnVar with conventional obs	
+| Início | - | Fim (duração) | Título | 
+|--------|---|-----|--------|
+|11:30	|–|	12:30 (60 mins) |	Practical session (1): code build/ctest, obs conversion, hofx |	
+|15:45	|–|	17:00 (75 mins)	| Practical session (2): 3D/4DEnVar with conventional obs	|
 
 ### Friday 22 September
 
-11:15	–	12:30 (75 mins)	Practical session (3): 3DVar/Hybrid with satellite radiance	
-14:50	–	16:30 (100 mins)	Practical session (4): EDA/LETKF, Plot OMB/OMA, Regional	
+| Início | - | Fim (duração) | Título | 
+|--------|---|-----|--------|
+|11:15   |–|	12:30 (75 mins)|	Practical session (3): 3DVar/Hybrid with satellite radiance|	
+|14:50	|–|	16:30 (100 mins)|	Practical session (4): EDA/LETKF, Plot OMB/OMA, Regional|	
 
 Nas atividades práticas houve uma lista de tarefas a serem desenvolvidas pelos participantes. As instruções para as aulas práticas estão disponives no link https://www2.mmm.ucar.edu/projects/mpas-jedi/tutorial/202309NCAR/.
 
